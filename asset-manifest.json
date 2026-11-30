@@ -1,0 +1,25 @@
+{
+  "version": "36ea78b76229",
+  "files": [
+    "./VERSION.json",
+    "./assets/coerceStr-nWh3vHn4.js",
+    "./assets/desktopBridge-_Ub27HN1.js",
+    "./assets/i18n-names-DfUAAm3O.js",
+    "./assets/index-BkXP43Oj.js",
+    "./assets/index-CsXrKn-a.css",
+    "./assets/inter-latin-Dx4kXJAl.woff2",
+    "./assets/inter-latin-ext-DO1Apj_S.woff2",
+    "./assets/preload-helper-Dz8qbnEc.js",
+    "./assets/pressstart2p-latin-_wFEWmAB.woff2",
+    "./assets/pressstart2p-latin-ext-DpfYvR5A.woff2",
+    "./assets/saveCompress.worker-BBPo1sj3.js",
+    "./img/favicon.png",
+    "./img/flags/fr.svg",
+    "./img/flags/gb.svg",
+    "./img/icon-192.png",
+    "./img/placeholder-pikachu.png",
+    "./img/start-menu.webp",
+    "./index.html",
+    "./manifest.json"
+  ]
+}
