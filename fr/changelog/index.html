@@ -1,0 +1,656 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">
+    <meta name="robots" content="noindex, follow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Changelog PokéTime – Mises à Jour &amp; Patch Notes</title><meta name="description" content="Dernières mises à jour et patch notes de PokéTime : nouveautés endgame, équilibrages, nouvelles régions, améliorations d’interface et correctifs."><meta name="theme-color" content="#1a1e16"><link rel="icon" type="image/png" sizes="256x256" href="../../img/favicon.png"><link rel="icon" type="image/x-icon" sizes="16x16 24x24 32x32 48x48 64x64" href="../../img/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="../../img/icon-180.png"><link rel="manifest" href="../../manifest.json"><link rel="preload" as="font" type="font/woff2" crossorigin href="../../assets/inter-latin-Dx4kXJAl.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../../assets/pressstart2p-latin-_wFEWmAB.woff2"><link rel="canonical" href="https://poketime-idle.com/fr/changelog/"><link rel="alternate" hreflang="en" href="https://poketime-idle.com/en/changelog/"><link rel="alternate" hreflang="fr" href="https://poketime-idle.com/fr/changelog/"><link rel="alternate" hreflang="x-default" href="https://poketime-idle.com/en/changelog/"><meta property="og:type" content="website"><meta property="og:site_name" content="PokéTime"><meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="en_US"><meta property="og:title" content="Changelog PokéTime – Mises à Jour &amp; Patch Notes"><meta property="og:description" content="Dernières mises à jour et patch notes de PokéTime : nouveautés endgame, équilibrages, nouvelles régions, améliorations d’interface et correctifs."><meta property="og:url" content="https://poketime-idle.com/fr/changelog/"><meta property="og:image" content="https://poketime-idle.com/img/landing/og-image-fr.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Changelog PokéTime – Mises à Jour &amp; Patch Notes"><meta name="twitter:description" content="Dernières mises à jour et patch notes de PokéTime : nouveautés endgame, équilibrages, nouvelles régions, améliorations d’interface et correctifs."><meta name="twitter:image" content="https://poketime-idle.com/img/landing/og-image-fr.png"><meta name="twitter:image:alt" content="PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"PokéTime","alternateName":["PokeTime","PokéTime Idle"],"url":"https://poketime-idle.com/","inLanguage":["en","fr"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"PokéTime","item":"https://poketime-idle.com/"},{"@type":"ListItem","position":2,"name":"Français","item":"https://poketime-idle.com/fr/"},{"@type":"ListItem","position":3,"name":"Changelog","item":"https://poketime-idle.com/fr/changelog/"}]},{"@type":"CollectionPage","name":"Changelog PokéTime – Mises à Jour \u0026 Patch Notes","description":"Dernières mises à jour et patch notes de PokéTime : nouveautés endgame, équilibrages, nouvelles régions, améliorations d’interface et correctifs.","url":"https://poketime-idle.com/fr/changelog/","inLanguage":"fr","about":{"@type":"VideoGame","name":"PokéTime","softwareVersion":"0.1.387"}}]}</script><style>@font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400 800;
+            font-display: swap;
+            src: url('../../assets/inter-latin-ext-DO1Apj_S.woff2') format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400 800;
+            font-display: swap;
+            src: url('../../assets/inter-latin-Dx4kXJAl.woff2') format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        @font-face {
+            font-family: 'Press Start 2P';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('../../assets/pressstart2p-latin-ext-DpfYvR5A.woff2') format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'Press Start 2P';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('../../assets/pressstart2p-latin-_wFEWmAB.woff2') format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+
+        :root {
+            --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-display: 'Press Start 2P', monospace;
+            --bg-canvas: #141816;
+            --panel: #1e222b;
+            --panel-frame: #252f2b;
+            --panel-surface: #252830;
+            --well: #151821;
+            --border: rgba(112, 134, 122, 0.42);
+            --border-hi: rgba(255, 255, 255, 0.12);
+            --btn2-bg-top: #363a45;
+            --btn2-bg-bot: #262932;
+            --green: #22c55e;
+            --green-dark: #16a34a;
+            --green-deep: #15803d;
+            --olive: #3d6b1e;
+            --olive-border: #4a7c23;
+            --olive-bright: #4ade80;
+            --gold: #fbbf24;
+            --gold-dark: #f59e0b;
+            --blue: #38bdf8;
+            --purple: #a855f7;
+            --red: #ef4444;
+            --pink: #ec4899;
+            --teal: #10b981;
+            --text: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: var(--font-ui);
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--bg-canvas);
+            background-image:
+                linear-gradient(160deg, rgba(12, 18, 16, 0.86) 0%, rgba(20, 28, 25, 0.90) 45%, rgba(15, 23, 42, 0.92) 100%),
+                url('../../img/background.webp');
+            background-size: cover;
+            background-position: center top;
+            background-repeat: no-repeat;
+        }
+
+        @media (min-width: 900px) {
+            body { background-attachment: fixed; }
+        }
+
+        a { color: var(--blue); }
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible,
+        summary:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        /* ── Top Tactical HUD Bar ── */
+        .hud-bar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(21, 24, 33, 0.94);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .hud-bar-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 9px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px 14px;
+        }
+
+        .hud-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            text-decoration: none;
+            color: var(--text);
+        }
+
+        .hud-brand img {
+            width: 24px;
+            height: 24px;
+            image-rendering: pixelated;
+            display: block;
+        }
+
+        .hud-brand-name {
+            font-family: var(--font-display);
+            font-size: 11px;
+            letter-spacing: 0.04em;
+            color: var(--gold);
+            text-shadow: 0 2px 0 rgba(0, 0, 0, 0.7);
+        }
+
+        .hud-nav-tabs {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-wrap: wrap;
+        }
+
+        .hud-tab {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 10px;
+            border-radius: 4px;
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            background: rgba(30, 34, 43, 0.78);
+            color: var(--text-secondary);
+            font-family: var(--font-display);
+            font-size: 8px;
+            letter-spacing: 0.03em;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+        }
+
+        .hud-tab:hover {
+            border-color: rgba(125, 211, 252, 0.6);
+            color: var(--text);
+        }
+
+        .hud-tab.active {
+            background: linear-gradient(180deg, rgba(61, 107, 30, 0.92), rgba(36, 66, 17, 0.95));
+            border-color: rgba(74, 222, 128, 0.7);
+            color: #ffffff;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+        }
+
+        .hud-tools {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .hud-icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 28px;
+            padding: 0;
+            border: 1px solid rgba(148, 163, 184, 0.42);
+            background: linear-gradient(180deg, var(--btn2-bg-top), var(--btn2-bg-bot));
+            color: #e2e8f0;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: transform 140ms ease, border-color 140ms ease, color 140ms ease;
+        }
+
+        .hud-icon-btn:hover {
+            border-color: rgba(56, 189, 248, 0.85);
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+
+        .hud-icon-btn svg {
+            width: 16px;
+            height: 16px;
+            display: block;
+        }
+
+        .hud-flag-btn {
+            gap: 5px;
+            width: auto;
+            padding: 0 8px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .hud-flag-btn img {
+            width: 18px;
+            height: 12px;
+            object-fit: cover;
+            border-radius: 2px;
+            display: block;
+        }
+
+        .hud-play-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            height: 28px;
+            padding: 0 11px;
+            border-radius: 4px;
+            border: 1px solid rgba(250, 204, 21, 0.72);
+            background: linear-gradient(135deg, var(--green), var(--green-dark) 55%, var(--green-deep));
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: 8px;
+            text-decoration: none;
+            white-space: nowrap;
+            box-shadow: 0 3px 10px rgba(21, 128, 61, 0.4);
+            transition: transform 120ms ease, filter 140ms ease;
+        }
+
+        .hud-play-btn:hover {
+            filter: brightness(1.08);
+            transform: translateY(-1px);
+        }
+
+        /* ── Layout & Breadcrumb ── */
+        .wrap {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 18px 44px;
+        }
+
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            color: var(--gold);
+            text-decoration: underline;
+        }
+
+        /* ── Hero ── */
+        .page-hero {
+            background-color: var(--panel-frame);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+            background-size: 12px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 22px;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 var(--border-hi);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+
+        .page-hero-main {
+            flex: 1 1 540px;
+            min-width: 0;
+        }
+
+        .page-hero-head {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 10px;
+        }
+
+        .hero-sprite-badge {
+            width: 58px;
+            height: 58px;
+            border-radius: 6px;
+            background: var(--well);
+            border: 1px solid rgba(251, 191, 36, 0.45);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+        }
+
+        .hero-sprite-badge img {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
+            image-rendering: pixelated;
+            display: block;
+        }
+
+        h1 {
+            margin: 0;
+            font-family: var(--font-display);
+            font-size: clamp(13px, 2vw, 19px);
+            line-height: 1.55;
+            color: var(--text);
+            text-shadow: 0 2px 0 rgba(0, 0, 0, 0.7);
+        }
+
+        .hero-lead {
+            margin: 8px 0 14px;
+            color: var(--text-secondary);
+            font-size: 15px;
+            max-width: 740px;
+        }
+
+        .stat-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+        }
+
+        .stat-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 6px 10px;
+            background: rgba(21, 24, 33, 0.92);
+            border: 1px solid var(--border);
+            border-left-width: 3px;
+            border-radius: 4px;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-secondary);
+        }
+
+        .stat-pill strong {
+            font-family: var(--font-display);
+            font-size: 8.5px;
+            color: var(--text);
+            letter-spacing: 0.03em;
+        }
+
+        .accent-green { border-left-color: var(--olive-bright); }
+        .accent-gold { border-left-color: var(--gold); }
+        .accent-blue { border-left-color: var(--blue); }
+        .accent-purple { border-left-color: var(--purple); }
+        .accent-teal { border-left-color: var(--teal); }
+        .accent-red { border-left-color: var(--red); }
+
+        .cta-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 12px 22px;
+            border-radius: 4px;
+            border: 1px solid rgba(250, 204, 21, 0.78);
+            background: linear-gradient(135deg, var(--green), var(--green-dark) 55%, var(--green-deep));
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: 10.5px;
+            letter-spacing: 0.02em;
+            text-decoration: none;
+            white-space: nowrap;
+            box-shadow: 0 6px 20px rgba(21, 128, 61, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+            transition: transform 120ms ease, filter 140ms ease;
+        }
+
+        .cta-primary:hover {
+            filter: brightness(1.08);
+            transform: translateY(-2px);
+        }
+
+        .cta-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            padding: 10px 15px;
+            border-radius: 4px;
+            border: 1px solid rgba(148, 163, 184, 0.45);
+            background: linear-gradient(180deg, var(--btn2-bg-top), var(--btn2-bg-bot));
+            color: var(--text);
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 120ms ease, border-color 140ms ease;
+        }
+
+        .cta-secondary:hover {
+            border-color: rgba(56, 189, 248, 0.8);
+            transform: translateY(-1px);
+        }
+
+        /* ── Tactical Game Panels ── */
+        .game-panel {
+            margin-top: 20px;
+            background-color: var(--panel-frame);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+            background-size: 12px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 var(--border-hi);
+            overflow: hidden;
+        }
+
+        .panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 11px 16px;
+            background: linear-gradient(180deg, #27322e 0%, #1c2421 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .panel-title-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .panel-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 2px;
+            background: var(--olive-bright);
+            box-shadow: 0 0 8px rgba(74, 222, 128, 0.65);
+            flex-shrink: 0;
+        }
+
+        .panel-header h2 {
+            margin: 0;
+            font-family: var(--font-display);
+            font-size: clamp(10px, 1.5vw, 12.5px);
+            line-height: 1.5;
+            letter-spacing: 0.03em;
+            color: var(--text);
+        }
+
+        .panel-tag {
+            font-family: var(--font-display);
+            font-size: 8px;
+            padding: 4px 8px;
+            border-radius: 3px;
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--gold);
+            white-space: nowrap;
+        }
+
+        .panel-body {
+            padding: 16px;
+        }
+
+        /* ── Filter Inputs & Pills ── */
+        .tactical-input,
+        .tactical-select {
+            height: 36px;
+            padding: 0 12px;
+            border-radius: 5px;
+            border: 1px solid rgba(148, 163, 184, 0.35);
+            background: var(--well);
+            color: var(--text);
+            font-family: var(--font-ui);
+            font-size: 13.5px;
+        }
+
+        .tactical-input::placeholder { color: var(--text-muted); }
+
+        .pill-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 11px;
+            border-radius: 999px;
+            border: 1px solid rgba(148, 163, 184, 0.3);
+            background: rgba(15, 23, 42, 0.72);
+            color: var(--text-secondary);
+            font-family: var(--font-ui);
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: border-color 130ms ease, color 130ms ease, background-color 130ms ease;
+        }
+
+        .pill-btn:hover {
+            border-color: rgba(125, 211, 252, 0.65);
+            color: var(--text);
+        }
+
+        .pill-btn.active {
+            background: rgba(251, 191, 36, 0.2);
+            border-color: rgba(251, 191, 36, 0.75);
+            color: #fef3c7;
+        }
+
+        /* ── Footer ── */
+        footer {
+            margin-top: 28px;
+            padding: 18px 8px 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-muted);
+            font-size: 12.5px;
+            text-align: center;
+        }
+
+        footer p { margin: 0; }
+
+        @media (max-width: 780px) {
+            .hud-nav-tabs {
+                order: 3;
+                width: 100%;
+                padding-top: 4px;
+                border-top: 1px solid rgba(255, 255, 255, 0.08);
+            }
+        }
+
+        @media (max-width: 540px) {
+            .hud-bar-inner { padding: 8px 12px; }
+            .hud-brand-name { font-size: 10px; }
+            .hud-tab { font-size: 7.5px; padding: 5px 8px; }
+            .hud-icon-btn { width: 30px; height: 26px; }
+            .hud-flag-btn { width: auto; padding: 0 7px; }
+            .hud-flag-label { display: none; }
+            .wrap { padding: 14px 12px 30px; }
+            .page-hero { padding: 15px; }
+            .panel-body { padding: 13px; }
+            .panel-header > .panel-tag { display: none; }
+            .cta-primary { width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; animation: none !important; }
+        }
+
+        .cl-featured {
+            border-color: rgba(251, 191, 36, 0.52);
+        }
+        .cl-featured .panel-header {
+            background: linear-gradient(180deg, rgba(120, 53, 15, 0.35) 0%, #1c2421 100%);
+        }
+        .cl-version-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .cl-version-title {
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--gold);
+            margin: 0;
+        }
+        .cl-date-pill {
+            font-family: var(--font-display);
+            font-size: 8.5px;
+            padding: 4px 8px;
+            border-radius: 4px;
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: var(--text-secondary);
+        }
+        .cl-bullet-list {
+            margin: 0;
+            padding-left: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        .cl-bullet-list li::marker {
+            color: var(--olive-bright);
+        }
+        .cl-timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .cl-entry-card {
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-left: 3px solid var(--blue);
+            border-radius: 5px;
+            padding: 14px 16px;
+        }
+        .cl-entry-card:first-child {
+            border-left-color: var(--olive-bright);
+        }
+        .cl-entry-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        .cl-entry-ver {
+            font-family: var(--font-display);
+            font-size: 10px;
+            color: var(--text);
+        }
+        .cl-note-banner {
+            margin-bottom: 12px;
+            padding: 9px 12px;
+            border-radius: 5px;
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            color: var(--text-secondary);
+            font-size: 12.5px;
+        }
+        .cl-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }</style></head><body><header class="hud-bar"><div class="hud-bar-inner"><a class="hud-brand" href="../../" aria-label="PokéTime"><img src="../../img/favicon.png" width="24" height="24" alt=""> <span class="hud-brand-name">POKÉTIME</span></a><nav class="hud-nav-tabs" aria-label="Sections"><a class="hud-tab" href="../">Accueil</a> <a class="hud-tab" href="../guide/">Guide</a> <a class="hud-tab" href="../tier-list/">Tier List</a> <a class="hud-tab active" href="../changelog/" aria-current="page">Changelog</a></nav><div class="hud-tools"><a class="hud-icon-btn hud-flag-btn" href="../../en/changelog/" hreflang="en" lang="en" title="English version"><img src="../../img/flags/gb.svg" width="18" height="12" alt=""> <span class="hud-flag-label">EN</span> </a><a class="hud-icon-btn" href="https://discord.gg/PDCShbMx4S" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.27 5.33A17.4 17.4 0 0 0 15.88 4l-.2.37a16.1 16.1 0 0 1 4.06 1.3 16.5 16.5 0 0 0-13.48 0A16.1 16.1 0 0 1 10.32 4L10.12 4a17.4 17.4 0 0 0-3.39 1.33C3.72 8.9 2.88 12.37 3.3 15.8A17.6 17.6 0 0 0 8.7 18l.52-.7a11.5 11.5 0 0 1-1.82-.88l.45-.35c3.6 1.67 7.5 1.67 11.05 0l.46.35c-.58.35-1.19.65-1.83.88l.52.7a17.6 17.6 0 0 0 5.4-2.2c.5-4.06-.84-7.5-3.18-10.47ZM9.7 14.1c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.21 1.97-2.21 1.1 0 1.98.99 1.97 2.2 0 1.22-.87 2.21-1.97 2.21Zm6.6 0c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.21 1.97-2.21 1.1 0 1.98.99 1.97 2.2 0 1.22-.86 2.21-1.97 2.21Z"/></svg></a><a class="hud-icon-btn" href="https://www.reddit.com/r/PokeTimeIdle/" target="_blank" rel="noopener noreferrer" aria-label="Reddit" title="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 3.4a1.15 1.15 0 0 0-.78 1.95 6.9 6.9 0 0 0-3.55 1.22 2.05 2.05 0 1 0-2.22 3.32 3.8 3.8 0 0 0-.08.84c0 2.86 2.55 5.17 5.7 5.17s5.7-2.31 5.7-5.17c0-.29-.03-.57-.08-.84a2.05 2.05 0 1 0-2.14-3.24 6.9 6.9 0 0 0-3.1-1.1 1.15 1.15 0 0 0 .55-1.15Zm-4.55 8.2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Zm4.55 3.15c-.7.62-1.7.62-2.4 0a.55.55 0 0 1 .72-.84c.28.24.68.24.96 0a.55.55 0 0 1 .72.84Zm-.85-2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg></a><a class="hud-play-btn" href="../../">▶ JOUER</a></div></div></header><div class="wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">PokéTime</a> <span aria-hidden="true">/</span> <span aria-current="page">Changelog</span></nav><section class="page-hero"><div class="page-hero-main"><div class="page-hero-head"><div class="hero-sprite-badge"><img src="../../img/quest-token.png" width="44" height="44" alt="Changelog"></div><h1>Changelog PokéTime – Mises à Jour &amp; Patch Notes</h1></div><p class="hero-lead">Suis l’évolution de PokéTime : nouvelles régions, équilibrages de combat, fonctionnalités endgame, optimisations de performance et correctifs.</p><div class="stat-strip"><div class="stat-pill accent-gold"><strong>v0.1.387</strong> Version actuelle</div><div class="stat-pill accent-green"><strong>BUILD #387</strong> En ligne</div><div class="stat-pill accent-blue"><strong>8 JALONS</strong> Historique majeur</div></div></div><div><a class="cta-primary" href="../../">▶ JOUER MAINTENANT</a></div></section><section class="game-panel cl-featured" aria-labelledby="clFeaturedTitle"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span><h2 id="clFeaturedTitle">Dernière mise à jour majeure</h2></div><span class="panel-tag">NOUVEAUTÉS</span></div><div class="panel-body"><div class="cl-version-row"><h3 class="cl-version-title">v0.1.387 — Grande Mise à Jour</h3><span class="cl-date-pill">2026-11-28</span></div><ul class="cl-bullet-list"><li>Musique dynamique, nouveaux effets sonores et réglages audio.</li><li>Combats plus fluides avec efficacité en direct, Auto-Méga et raccourcis clavier.</li><li>Nouveautés Endgame : Panthéon du Pokédex, nouveaux skins, titres et partage d’équipes.</li><li>Points de prestige repensés : le bonus par stat devient multiplicatif (utile même à haut Prestige) avec un rendement décroissant (+5 % au 1er point, jusqu’à +20 % max), récompensant la répartition sur plusieurs stats.</li><li>Staking Team Rocket accéléré : durée des cycles divisée par 3 pour la même efficacité.</li><li>Confort amélioré : recherche sur la carte, « Tout réclamer » et rapport hors-ligne repensé.</li><li>Traduction FR/EN complète et instantanée sur toutes les régions, plus un Mode Daltonien.</li><li>Jeu plus rapide, plus fluide et synchronisation Cloud plus fiable.</li><li>Sac à dos : sélecteur rapide de quantité par clic (×1, ×10, ×100, Tout) sur PC et mobile, et badge de notification de l’onglet Sac masqué pour les incubateurs gérés en auto-incubation.</li></ul><div class="cl-actions"><a class="cta-secondary" href="https://discord.gg/PDCShbMx4S" target="_blank" rel="noopener noreferrer">Changelogs quotidiens sur Discord</a> <a class="cta-secondary" href="https://github.com/PokeTime-Idle/PokeTime/releases/latest" target="_blank" rel="noopener noreferrer">Releases Desktop (GitHub)</a></div></div></section><section class="game-panel" aria-labelledby="clHistoryTitle"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span><h2 id="clHistoryTitle">Historique des versions marquantes</h2></div><span class="panel-tag">TIMELINE</span></div><div class="panel-body"><p class="cl-note-banner">Les notes techniques détaillées issues du dépôt ci-dessous sont conservées en anglais ; les nouveautés principales sont traduites ci-dessus.</p><div class="cl-timeline"><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">Unreleased</span> <span class="cl-date-pill">2026-12-01</span></div><ul class="cl-bullet-list"><li>Bag item quantity selector: added a compact cycling quantity toggle (`×1` → `×10` → `×100` → `All`) in the bag toolbar on both desktop and mobile (defaults to `×1` on desktop and `×10` on mobile, persists numeric modes in `localStorage` without persisting `All`, protects non-bulk items at `×1`, and hides keyboard-only `Ctrl: All` hints on mobile).</li><li>Bag tab badge (auto-incubation): ready incubator slots handled by active auto-incubation no longer trigger the Bag / Extras notification badge, and incubator auto-click now runs before online auto-incubation ticks.</li></ul></article><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">Unreleased</span> <span class="cl-date-pill">2026-11-15</span></div><ul class="cl-bullet-list"><li>Pokédex: ultimate slot Pokémon now count toward ownership quests; fixed Sirfetch’d and Farfetch’d name variants and recalculated ownership quest progress when loading saves.</li><li>Auto-catch: added Off, All, and Shiny only modes for roamers and farmable legendaries, with saved preferences and controls adapted for mobile.</li><li>Galar League: added Marnie to the lineup, strengthened opposing teams, and increased League stat scaling. Leon now fields six Pokémon.</li><li>Paldea progression: fixed badge conflicts with other regions, premature Gym and Academy unlocks, and Victory Road and League access checks; added repairs for existing saves.</li><li>Quest guidance: starter-specific duplicate fusion instructions and clearer Surf quest steps, including where to buy TM Surf for 250 Quest Tokens. Retired the old Surf compensation promo code.</li><li>Pokémon sprites: fixed missing Galar form sprites in trainer and faction encounters and improved species alias handling.</li><li>Special incubators: discovery hints now respect Rival settings and cooldowns, appear less often at the Casino, and reveal less in Professor Oak’s help pages.</li><li>Notifications: three-column layout at the bottom of the screen on desktop, with adapted placement for mobile, AFK mode, Rocket battles, and farm battles.</li><li>Responsiveness: faster save selection screen, immediate save button feedback, and batched saving of Trainer Card customizations.</li><li>Zone progression: reuse the grid when its content is unchanged and reserve sprite dimensions to stabilize the layout.</li><li>Offline report: added loading placeholders while rewards are calculated and disabled claiming until calculation finishes; retained a stable, scrollable layout with actions at the bottom on desktop and mobile.</li><li>Validation: expanded regression coverage for Pokédex, auto-catch modes, regional progression, incubator hints, notifications, and modal layouts; refreshed performance measurements.</li></ul></article><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">v0.1.387</span> <span class="cl-date-pill">2026-11-06</span></div><ul class="cl-bullet-list"><li>Player Masteries: 4 new mastery trees added (Berry Tree, Champions Tower, Battle Subway, Expeditions) with passive bonuses and rank 5 perks (auto-fertilize, relic rerolls, team preview, and auto-relaunch).</li><li>Expeditions Auto-Relaunch: automated mission relaunch with multi-cycle offline catch-up (up to 48h) and consolidated summary notifications.</li><li>Expeditions UI: clean single-row header with toggle sound and decluttered timers.</li><li>Battle Subway: held items rebalanced (capped at 2 purchases with enhanced effects) and negative status debuffs carryover with Terrain Extender.</li><li>Bugfixes: corrected Pokédex mastery potency display and fixed mastery point stat resets.</li></ul></article><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">v0.1.386</span> <span class="cl-date-pill">2026-05-26</span></div><ul class="cl-bullet-list"><li>Pokemon Tower rival encounter toned down (level/stats).</li><li>Battle Subway shop rebalance: held item prices doubled (12/16 BP), all 7 held items capped at 2 max purchases (including Loaded Dice &amp; Rhythm Band), and effects buffed (Terrain Extender +100% duration, Blunder Policy +30% stackable with stage cap 10, Weakness Policy +30% stackable with stage cap 10, Loaded Dice max hits + 50% bonus hit chance including multi-hit ultimates, Clear Amulet converts stat reductions into buffs, Punching Glove +25% physical damage, Rhythm Band +10%/hit up to +100% with per-hit crescendo).</li><li>Terrain Extender debuff carryover: negative status debuffs (sleep, burn, poison, paralysis, freeze, stun, confusion, scare, mire) now carry over to incoming enemies across all PvE &amp; PvP modes (Subway, Tower, Champions Tower, Arena/Elite Four, Gym Trainers, Farm Threats, Zone Wild live/sim, AI switches) preserving elapsed duration while respecting type/talent immunities; sleep duration scaling corrected.</li></ul></article><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">v0.1.385</span> <span class="cl-date-pill">2026-05-25</span></div><ul class="cl-bullet-list"><li>Offline: boss/epic/farm-move quest replay after catch-up simulation.</li><li>Auto Mode quest: 10 manual ultimates (was 20), save migration on load.</li><li>Genetics quests: clarified hatched Pokemon rarity vs egg rarity (guides + i18n).</li><li>Kanto maxTier rebalance; progression toast skips locked hub zones.</li><li>Maternal Instinct buff (~15%/stack) + UI on talents, bag, egg buttons.</li><li>DPS meter sync on evolution; storage panel refresh on equip from storage.</li><li>First rival encounter toned down; new games start with 0 combat tickets.</li><li>Tests: offline quests, progression zone, storeUtils.</li></ul></article><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">v0.1.229</span> <span class="cl-date-pill">2026-04-19</span></div><ul class="cl-bullet-list"><li>Fix: rapport offline non declenche sur Brave Android (visibilitychange manque) — ceinture pageshow/focus + fallback lastSaveTime</li></ul></article><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">v0.1.55</span> <span class="cl-date-pill">2026-03-21</span></div><ul class="cl-bullet-list"><li>feat: add Sinnoh region (Platinum) with 45 zones, 8 gyms, Elite Four, map hotspots, and region compatibility</li></ul></article><article class="cl-entry-card"><div class="cl-entry-head"><span class="cl-entry-ver">v0.1.0</span> <span class="cl-date-pill">2026-03-14</span></div><ul class="cl-bullet-list"><li>Initial semantic versioning baseline.</li></ul></article></div></div></section><footer><p>PokéTime est un projet de fan non officiel, sans lien avec Nintendo, Game Freak, Creatures Inc. ni The Pokémon Company, et non approuvé ni sponsorisé par eux. Pokémon et les noms des personnages Pokémon sont des marques de leurs propriétaires respectifs.</p></footer></div><script>(function () {
+            var host = location.hostname;
+            if (host === 'localhost' || host === '127.0.0.1' || host === '::1') return;
+            var beacon = document.createElement('script');
+            beacon.defer = true;
+            beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+            beacon.setAttribute('data-cf-beacon', '{"token": "d220d1fc691a4f9e985e1b2fc1e0d15b"}');
+            document.body.appendChild(beacon);
+        })();</script></body></html>
