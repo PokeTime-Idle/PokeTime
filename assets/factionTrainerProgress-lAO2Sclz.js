@@ -1,0 +1,1 @@
+import{l as o}from"./i18n-es-CmwnxpMj.js";var i=o;function f(t){return Object.entries(i).find(([,e])=>e?.[t])?.[0]}function s(t,e,n){const r=t?.rivalState,a=r?.zonesDefeated;return!!(n&&a?.[n]||a?.[String(e)]||r?.defeatedTrainers?.[`rival:${e}`])}function u(t,e){const n=i[e];return n?Object.values(n).filter(({zoneId:r,rivalKey:a})=>s(t,r,a)).length:0}export{f as n,s as r,u as t};

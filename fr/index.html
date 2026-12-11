@@ -1,0 +1,950 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">
+    <meta name="robots" content="noindex, follow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit</title><meta name="description" content="Joue gratuitement à PokéTime dans ton navigateur : capture des Pokémon dans 9 régions, progresse hors-ligne et grimpe la Tour des Champions. Sans compte."><meta name="theme-color" content="#1a1e16"><link rel="icon" type="image/png" sizes="256x256" href="../img/favicon.png"><link rel="icon" type="image/x-icon" sizes="16x16 24x24 32x32 48x48 64x64" href="../img/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="../img/icon-180.png"><link rel="manifest" href="../manifest.json"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/inter-latin-Dx4kXJAl.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/pressstart2p-latin-_wFEWmAB.woff2"><link rel="preload" as="image" href="../img/start-menu.webp" fetchpriority="high"><link rel="canonical" href="https://poketime-idle.com/fr/"><link rel="alternate" hreflang="en" href="https://poketime-idle.com/en/"><link rel="alternate" hreflang="fr" href="https://poketime-idle.com/fr/"><link rel="alternate" hreflang="x-default" href="https://poketime-idle.com/en/"><meta property="og:type" content="website"><meta property="og:site_name" content="PokéTime"><meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="en_US"><meta property="og:title" content="PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit"><meta property="og:description" content="Capture et entraîne des Pokémon dans 9 régions, grimpe la Tour des Champions, progresse même hors-ligne. Gratuit, dans ton navigateur."><meta property="og:url" content="https://poketime-idle.com/fr/"><meta property="og:image" content="https://poketime-idle.com/img/landing/og-image-fr.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit"><meta name="twitter:description" content="Capture et entraîne des Pokémon dans 9 régions, grimpe la Tour des Champions, progresse même hors-ligne. Gratuit, dans ton navigateur."><meta name="twitter:image" content="https://poketime-idle.com/img/landing/og-image-fr.png"><meta name="twitter:image:alt" content="PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit"><script type="application/ld+json">{
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": "PokéTime",
+                "alternateName": ["PokeTime", "PokéTime Idle"],
+                "url": "https://poketime-idle.com/",
+                "inLanguage": ["fr", "en"]
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "PokéTime", "item": "https://poketime-idle.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "Français", "item": "https://poketime-idle.com/fr/" }
+                ]
+            },
+            {
+                "@type": ["VideoGame", "WebApplication"],
+                "name": "PokéTime",
+                "url": "https://poketime-idle.com/fr/",
+                "description": "Joue gratuitement à PokéTime dans ton navigateur : capture des Pokémon dans 9 régions, progresse hors-ligne et grimpe la Tour des Champions. Sans compte.",
+                "genre": ["Jeu idle", "Jeu incrémental", "Jeu de rôle"],
+                "gamePlatform": ["Web Browser", "Windows", "Linux"],
+                "applicationCategory": "Game",
+                "operatingSystem": "Any",
+                "browserRequirements": "Requires JavaScript and HTML5",
+                "playMode": "SinglePlayer",
+                "inLanguage": ["fr", "en"],
+                "softwareVersion": "0.1.387",
+                "image": "https://poketime-idle.com/img/landing/og-image-fr.png",
+                "screenshot": [
+                    "https://poketime-idle.com/img/landing/shot-1.webp",
+                    "https://poketime-idle.com/img/landing/shot-2.webp",
+                    "https://poketime-idle.com/img/landing/shot-3.webp"
+                ],
+                "downloadUrl": "https://github.com/PokeTime-Idle/PokeTime/releases/latest",
+                "sameAs": [
+                    "https://www.reddit.com/r/PokeTimeIdle/",
+                    "https://github.com/PokeTime-Idle/PokeTime",
+                    "https://discord.gg/PDCShbMx4S"
+                ],
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
+            }
+        ]
+    }</script><script type="application/ld+json">{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            { "@type": "Question", "name": "PokéTime est-il gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. PokéTime est entièrement gratuit, sans publicité et sans compte à créer." } },
+            { "@type": "Question", "name": "Faut-il télécharger quelque chose ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Le jeu fonctionne dans ton navigateur sur ordinateur et mobile. Une application Desktop optionnelle (Windows et Linux) est aussi disponible sur GitHub." } },
+            { "@type": "Question", "name": "Le jeu progresse-t-il quand je suis absent ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. PokéTime est un jeu idle : ta progression est calculée hors-ligne et un rapport s'affiche à ton retour." } },
+            { "@type": "Question", "name": "Où est stockée ma sauvegarde ?", "acceptedAnswer": { "@type": "Answer", "text": "Par défaut en local dans ton navigateur, avec export et import JSON libre. Tu peux activer en option le Cloud Sync chiffré de bout en bout (sans compte, via QR code) pour synchroniser PC et mobile. Une télémétrie technique strictement anonyme (équipes méta et erreurs JS, sans aucune donnée personnelle ni identifiant) aide à équilibrer le jeu." } },
+            { "@type": "Question", "name": "PokéTime est-il disponible dans d'autres langues ?", "acceptedAnswer": { "@type": "Answer", "text": "Le jeu est disponible en français et en anglais." } },
+            { "@type": "Question", "name": "PokéTime est-il un jeu Pokémon officiel ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. C'est un projet de fan non officiel, sans lien avec Nintendo, Game Freak ou The Pokémon Company." } }
+        ]
+    }</script><style>@font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400 800;
+            font-display: swap;
+            src: url('../assets/inter-latin-ext-DO1Apj_S.woff2') format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400 800;
+            font-display: swap;
+            src: url('../assets/inter-latin-Dx4kXJAl.woff2') format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        @font-face {
+            font-family: 'Press Start 2P';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('../assets/pressstart2p-latin-ext-DpfYvR5A.woff2') format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'Press Start 2P';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('../assets/pressstart2p-latin-_wFEWmAB.woff2') format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+
+        :root {
+            --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-display: 'Press Start 2P', monospace;
+            --bg-canvas: #141816;
+            --panel: #1e222b;
+            --panel-frame: #252f2b;
+            --panel-surface: #252830;
+            --well: #151821;
+            --border: rgba(112, 134, 122, 0.42);
+            --border-hi: rgba(255, 255, 255, 0.12);
+            --btn2-bg-top: #363a45;
+            --btn2-bg-bot: #262932;
+            --green: #22c55e;
+            --green-dark: #16a34a;
+            --green-deep: #15803d;
+            --olive: #3d6b1e;
+            --olive-bright: #4ade80;
+            --gold: #fbbf24;
+            --gold-dark: #f59e0b;
+            --blue: #38bdf8;
+            --purple: #a855f7;
+            --red: #ef4444;
+            --pink: #ec4899;
+            --teal: #10b981;
+            --text: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+        }
+
+        * { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: var(--font-ui);
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--bg-canvas);
+            background-image:
+                linear-gradient(160deg, rgba(12, 18, 16, 0.84) 0%, rgba(20, 28, 25, 0.88) 45%, rgba(15, 23, 42, 0.90) 100%),
+                url('../img/background.webp');
+            background-size: cover;
+            background-position: center top;
+            background-repeat: no-repeat;
+        }
+
+        @media (min-width: 900px) {
+            body { background-attachment: fixed; }
+        }
+
+        a { color: var(--blue); }
+        a:focus-visible,
+        summary:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        /* ── Top Tactical HUD Bar ── */
+        .hud-bar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(21, 24, 33, 0.92);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .hud-bar-inner {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 10px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px 14px;
+        }
+
+        .hud-nav-tabs {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-wrap: wrap;
+        }
+
+        .hud-tab {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 10px;
+            border-radius: 4px;
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            background: rgba(30, 34, 43, 0.78);
+            color: var(--text-secondary);
+            font-family: var(--font-display);
+            font-size: 8px;
+            letter-spacing: 0.03em;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+        }
+
+        .hud-tab:hover {
+            border-color: rgba(125, 211, 252, 0.6);
+            color: var(--text);
+        }
+
+        .hud-tab.active {
+            background: linear-gradient(180deg, rgba(61, 107, 30, 0.92), rgba(36, 66, 17, 0.95));
+            border-color: rgba(74, 222, 128, 0.7);
+            color: #ffffff;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+        }
+
+        .hud-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+        }
+
+        .hud-brand img {
+            width: 26px;
+            height: 26px;
+            image-rendering: pixelated;
+            display: block;
+        }
+
+        .hud-brand-name {
+            font-family: var(--font-display);
+            font-size: 12px;
+            letter-spacing: 0.04em;
+            color: var(--gold);
+            text-shadow: 0 2px 0 rgba(0, 0, 0, 0.7);
+        }
+
+        .hud-status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 8px;
+            border-radius: 4px;
+            border: 1px solid rgba(74, 222, 128, 0.4);
+            background: rgba(21, 128, 61, 0.25);
+            color: #86efac;
+            font-family: var(--font-display);
+            font-size: 8px;
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        .hud-status-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--olive-bright);
+            box-shadow: 0 0 8px var(--olive-bright);
+        }
+
+        .hud-tools {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .hud-icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 30px;
+            padding: 0;
+            border: 1px solid rgba(148, 163, 184, 0.42);
+            background: linear-gradient(180deg, var(--btn2-bg-top), var(--btn2-bg-bot));
+            color: #e2e8f0;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: transform 140ms ease, border-color 140ms ease, color 140ms ease;
+        }
+
+        .hud-icon-btn:hover {
+            border-color: rgba(56, 189, 248, 0.85);
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+
+        .hud-icon-btn svg {
+            width: 17px;
+            height: 17px;
+            display: block;
+        }
+
+        .hud-flag-btn {
+            gap: 6px;
+            width: auto;
+            padding: 0 9px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .hud-flag-btn img {
+            width: 20px;
+            height: 13px;
+            object-fit: cover;
+            border-radius: 2px;
+            display: block;
+        }
+
+        .hud-play-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            height: 30px;
+            padding: 0 12px;
+            border-radius: 4px;
+            border: 1px solid rgba(250, 204, 21, 0.72);
+            background: linear-gradient(135deg, var(--green), var(--green-dark) 55%, var(--green-deep));
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: 9px;
+            text-decoration: none;
+            white-space: nowrap;
+            box-shadow: 0 3px 10px rgba(21, 128, 61, 0.4);
+            transition: transform 120ms ease, filter 140ms ease;
+        }
+
+        .hud-play-btn:hover {
+            filter: brightness(1.08);
+            transform: translateY(-1px);
+        }
+
+        /* ── Main Wrapper ── */
+        .wrap {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 24px 18px 40px;
+        }
+
+        /* ── Hero ── */
+        .hero {
+            text-align: center;
+            padding: 12px 0 28px;
+        }
+
+        .logo-link {
+            display: inline-block;
+            text-decoration: none;
+            transition: transform 180ms ease;
+        }
+
+        .logo-link:hover { transform: translateY(-2px); }
+
+        .logo-sprite {
+            display: block;
+            width: min(540px, 88vw);
+            height: auto;
+            margin: 0 auto;
+            image-rendering: pixelated;
+            filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.78));
+        }
+
+        h1 {
+            font-family: var(--font-display);
+            font-size: clamp(14px, 2.35vw, 22px);
+            line-height: 1.6;
+            margin: 18px auto 12px;
+            max-width: 820px;
+            color: var(--text);
+            text-shadow: 0 3px 0 rgba(0, 0, 0, 0.75);
+        }
+
+        .lead {
+            color: var(--text-secondary);
+            font-size: clamp(15px, 2vw, 18px);
+            max-width: 700px;
+            margin: 0 auto 24px;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .cta-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 28px;
+            border-radius: 4px;
+            border: 1px solid rgba(250, 204, 21, 0.78);
+            background: linear-gradient(135deg, var(--green), var(--green-dark) 55%, var(--green-deep));
+            color: #ffffff;
+            font-family: var(--font-display);
+            font-size: clamp(11px, 1.8vw, 13px);
+            letter-spacing: 0.02em;
+            text-decoration: none;
+            box-shadow: 0 6px 20px rgba(21, 128, 61, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+            transition: transform 120ms ease, filter 140ms ease, box-shadow 140ms ease;
+        }
+
+        .cta-primary:hover {
+            filter: brightness(1.08);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(21, 128, 61, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 13px 18px;
+            border-radius: 4px;
+            border: 1px solid rgba(148, 163, 184, 0.45);
+            background: linear-gradient(180deg, var(--btn2-bg-top), var(--btn2-bg-bot));
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            transition: transform 120ms ease, border-color 140ms ease, color 140ms ease;
+        }
+
+        .cta-secondary:hover {
+            border-color: rgba(56, 189, 248, 0.8);
+            color: #e0f2fe;
+            transform: translateY(-1px);
+        }
+
+        .cta-secondary svg {
+            width: 17px;
+            height: 17px;
+            flex-shrink: 0;
+        }
+
+        /* ── Tactical Stat Pill Strip ── */
+        .stat-strip {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 7px;
+            margin: 18px auto 24px;
+        }
+
+        .stat-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 6px 10px;
+            background: rgba(21, 24, 33, 0.92);
+            border: 1px solid var(--border);
+            border-left-width: 3px;
+            border-radius: 4px;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+        }
+
+        .stat-pill strong {
+            font-family: var(--font-display);
+            font-size: 9px;
+            color: var(--text);
+            letter-spacing: 0.03em;
+        }
+
+        .accent-green { border-left-color: var(--olive-bright); }
+        .accent-gold { border-left-color: var(--gold); }
+        .accent-blue { border-left-color: var(--blue); }
+        .accent-purple { border-left-color: var(--purple); }
+        .accent-teal { border-left-color: var(--teal); }
+        .accent-red { border-left-color: var(--red); }
+        .accent-amber { border-left-color: var(--gold-dark); }
+        .accent-pink { border-left-color: var(--pink); }
+
+        /* ── Tactical Game Window & Panels ── */
+        .game-panel {
+            margin-top: 24px;
+            background-color: var(--panel-frame);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+            background-size: 12px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 var(--border-hi);
+            overflow: hidden;
+        }
+
+        .panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 12px 18px;
+            background: linear-gradient(180deg, #27322e 0%, #1c2421 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .panel-title-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .panel-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 2px;
+            background: var(--olive-bright);
+            box-shadow: 0 0 8px rgba(74, 222, 128, 0.65);
+            flex-shrink: 0;
+        }
+
+        .panel-header h2 {
+            margin: 0;
+            font-family: var(--font-display);
+            font-size: clamp(11px, 1.6vw, 13px);
+            line-height: 1.5;
+            letter-spacing: 0.03em;
+            color: var(--text);
+        }
+
+        .panel-tag {
+            font-family: var(--font-display);
+            font-size: 8px;
+            padding: 4px 8px;
+            border-radius: 3px;
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--gold);
+            white-space: nowrap;
+        }
+
+        .panel-body {
+            padding: 18px;
+        }
+
+        .panel-intro {
+            margin: 0 0 16px;
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        /* ── Featured Hero Battle Screen Frame ── */
+        .hero-window {
+            max-width: 920px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .shot-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .shot-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background: var(--well);
+        }
+
+        .hero-window .shot-img {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .shot-caption {
+            padding: 9px 14px;
+            background: var(--well);
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            font-size: 13px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .shot-caption strong {
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        /* ── Regions Strip ── */
+        .regions-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 18px;
+        }
+
+        .region-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 10px;
+            border-radius: 4px;
+            background: var(--well);
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-secondary);
+        }
+
+        .region-chip span {
+            font-family: var(--font-display);
+            font-size: 8px;
+            color: var(--olive-bright);
+        }
+
+        /* ── Feature Cards Grid ── */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .feature-card {
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-left-width: 3px;
+            border-radius: 5px;
+            padding: 14px 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+        }
+
+        .feature-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 5px;
+            background: rgba(37, 47, 43, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .feature-icon img {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+            image-rendering: pixelated;
+            display: block;
+        }
+
+        .feature-icon svg {
+            width: 20px;
+            height: 20px;
+            color: var(--gold);
+            display: block;
+        }
+
+        .feature-meta {
+            min-width: 0;
+        }
+
+        .feature-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .feature-badge {
+            font-family: var(--font-display);
+            font-size: 7px;
+            padding: 3px 6px;
+            border-radius: 3px;
+            background: rgba(56, 189, 248, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            color: #7dd3fc;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .feature-badge--gold {
+            background: rgba(245, 158, 11, 0.16);
+            border-color: rgba(251, 191, 36, 0.4);
+            color: var(--gold);
+        }
+
+        .feature-badge--green {
+            background: rgba(34, 197, 94, 0.16);
+            border-color: rgba(74, 222, 128, 0.38);
+            color: #86efac;
+        }
+
+        .feature-badge--purple {
+            background: rgba(168, 85, 247, 0.18);
+            border-color: rgba(192, 132, 252, 0.42);
+            color: #d8b4fe;
+        }
+
+        .feature-card h3 {
+            margin: 0;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .feature-card p {
+            margin: 0;
+            font-size: 13.5px;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        /* ── Resources Panel ── */
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .resource-card {
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-left-width: 3px;
+            border-radius: 5px;
+            padding: 14px 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 130ms ease, border-color 140ms ease;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(56, 189, 248, 0.72);
+        }
+
+        .resource-card h3 {
+            margin: 0 0 4px;
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .resource-card p {
+            margin: 0;
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        /* ── Screenshots Grid ── */
+        .shots-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .shot-card {
+            margin: 0;
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 6px;
+            overflow: hidden;
+            transition: transform 150ms ease, border-color 150ms ease;
+        }
+
+        .shot-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(74, 222, 128, 0.55);
+        }
+
+        .shot-card-bar {
+            padding: 7px 12px;
+            background: linear-gradient(180deg, #27322e 0%, #1c2421 100%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            font-family: var(--font-display);
+            font-size: 8px;
+            color: var(--text-secondary);
+            letter-spacing: 0.04em;
+        }
+
+        /* ── Tactical FAQ Accordion ── */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        details {
+            background: var(--well);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-left: 3px solid rgba(148, 163, 184, 0.4);
+            border-radius: 5px;
+            padding: 12px 15px;
+            transition: border-color 140ms ease;
+        }
+
+        details[open] {
+            border-left-color: var(--olive-bright);
+            border-color: rgba(74, 222, 128, 0.35);
+            border-left-width: 3px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 14.5px;
+            color: var(--text);
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        summary::-webkit-details-marker { display: none; }
+
+        summary::after {
+            content: '+';
+            font-family: var(--font-display);
+            font-size: 11px;
+            color: var(--gold);
+            flex-shrink: 0;
+        }
+
+        details[open] summary::after {
+            content: '−';
+            color: var(--olive-bright);
+        }
+
+        details p {
+            margin: 10px 0 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.55;
+        }
+
+        /* ── Community Panel ── */
+        .community-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .community-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 14px;
+            border-radius: 5px;
+            border: 1px solid rgba(148, 163, 184, 0.38);
+            background: linear-gradient(180deg, var(--btn2-bg-top), var(--btn2-bg-bot));
+            color: var(--text);
+            font-size: 13.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 120ms ease, border-color 140ms ease;
+        }
+
+        .community-btn:hover {
+            border-color: rgba(56, 189, 248, 0.8);
+            transform: translateY(-1px);
+        }
+
+        .community-btn svg {
+            width: 17px;
+            height: 17px;
+            flex-shrink: 0;
+        }
+
+        .community-btn img.flag {
+            width: 20px;
+            height: 13px;
+            border-radius: 2px;
+            display: block;
+        }
+
+        .final-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .final-cta-note {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        /* ── Footer ── */
+        footer {
+            margin-top: 28px;
+            padding: 18px 8px 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-muted);
+            font-size: 12.5px;
+            text-align: center;
+        }
+
+        footer p { margin: 0; }
+
+        @media (max-width: 780px) {
+            .feature-grid,
+            .shots-grid,
+            .resources-grid {
+                grid-template-columns: 1fr;
+            }
+            .hud-status-pill {
+                display: none;
+            }
+            .hud-nav-tabs {
+                order: 3;
+                width: 100%;
+                padding-top: 4px;
+                border-top: 1px solid rgba(255, 255, 255, 0.08);
+            }
+        }
+
+        @media (max-width: 540px) {
+            .hud-bar-inner { padding: 8px 12px; }
+            .hud-brand-name { font-size: 10px; }
+            .hud-tab { font-size: 7.5px; padding: 5px 8px; }
+            .hud-icon-btn { width: 32px; height: 28px; }
+            .hud-flag-btn { width: auto; padding: 0 7px; }
+            .hud-flag-label { display: none; }
+            .wrap { padding: 16px 12px 28px; }
+            .panel-body { padding: 14px; }
+            .panel-header > .panel-tag { display: none; }
+            .cta-primary { width: 100%; }
+            .cta-secondary { width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; }
+        }</style></head><body><header class="hud-bar"><div class="hud-bar-inner"><a class="hud-brand" href="../" aria-label="PokéTime"><img src="../img/favicon.png" width="26" height="26" alt=""> <span class="hud-brand-name">POKÉTIME</span> <span class="hud-status-pill"><span class="hud-status-dot" aria-hidden="true"></span>IDLE NAVIGATEUR</span></a><nav class="hud-nav-tabs" aria-label="Sections"><a class="hud-tab active" href="./" aria-current="page">Accueil</a> <a class="hud-tab" href="guide/">Guide</a> <a class="hud-tab" href="tier-list/">Tier List</a> <a class="hud-tab" href="changelog/">Changelog</a></nav><nav class="hud-tools" aria-label="Navigation"><a class="hud-icon-btn hud-flag-btn" href="../en/" hreflang="en" lang="en" title="English version"><img src="../img/flags/gb.svg" width="20" height="13" alt=""> <span class="hud-flag-label">EN</span> </a><a class="hud-icon-btn" href="https://discord.gg/PDCShbMx4S" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.27 5.33A17.4 17.4 0 0 0 15.88 4l-.2.37a16.1 16.1 0 0 1 4.06 1.3 16.5 16.5 0 0 0-13.48 0A16.1 16.1 0 0 1 10.32 4L10.12 4a17.4 17.4 0 0 0-3.39 1.33C3.72 8.9 2.88 12.37 3.3 15.8A17.6 17.6 0 0 0 8.7 18l.52-.7a11.5 11.5 0 0 1-1.82-.88l.45-.35c3.6 1.67 7.5 1.67 11.05 0l.46.35c-.58.35-1.19.65-1.83.88l.52.7a17.6 17.6 0 0 0 5.4-2.2c.5-4.06-.84-7.5-3.18-10.47ZM9.7 14.1c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.21 1.97-2.21 1.1 0 1.98.99 1.97 2.2 0 1.22-.87 2.21-1.97 2.21Zm6.6 0c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.21 1.97-2.21 1.1 0 1.98.99 1.97 2.2 0 1.22-.86 2.21-1.97 2.21Z"/></svg> </a><a class="hud-icon-btn" href="https://www.reddit.com/r/PokeTimeIdle/" target="_blank" rel="noopener noreferrer" aria-label="Reddit" title="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 3.4a1.15 1.15 0 0 0-.78 1.95 6.9 6.9 0 0 0-3.55 1.22 2.05 2.05 0 1 0-2.22 3.32 3.8 3.8 0 0 0-.08.84c0 2.86 2.55 5.17 5.7 5.17s5.7-2.31 5.7-5.17c0-.29-.03-.57-.08-.84a2.05 2.05 0 1 0-2.14-3.24 6.9 6.9 0 0 0-3.1-1.1 1.15 1.15 0 0 0 .55-1.15Zm-4.55 8.2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Zm4.55 3.15c-.7.62-1.7.62-2.4 0a.55.55 0 0 1 .72-.84c.28.24.68.24.96 0a.55.55 0 0 1 .72.84Zm-.85-2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg> </a><a class="hud-play-btn" href="../">▶ JOUER</a></nav></div></header><div class="wrap"><main><section class="hero"><a class="logo-link" href="../" aria-label="Jouer à PokéTime"><img class="logo-sprite" src="../img/start-menu.webp" width="1982" height="544" alt="Logo PokéTime – jeu Pokémon idle" fetchpriority="high"></a><h1>PokéTime – Jeu Pokémon Idle &amp; Incrémental gratuit</h1><p class="lead">Capture, entraîne et fais évoluer des Pokémon dans 9 régions, dans un RPG idle gratuit qui tourne directement dans ton navigateur. Ton équipe continue de combattre et de progresser, même quand tu n'es pas là.</p><div class="hero-actions"><a class="cta-primary" href="../">▶ JOUER DANS LE NAVIGATEUR</a> <a class="cta-secondary" href="https://github.com/PokeTime-Idle/PokeTime/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.5 19.5h7M12 16.5v3M12 7.5v5.5M9.5 10.8 12 13.3l2.5-2.5"/></svg> <span>App Desktop (Windows / Linux)</span></a></div><div class="stat-strip" aria-label="Points forts du jeu"><div class="stat-pill accent-green"><strong>9 RÉGIONS</strong> Kanto → Paldea</div><div class="stat-pill accent-gold"><strong>100% GRATUIT</strong> Sans pub</div><div class="stat-pill accent-blue"><strong>HORS-LIGNE</strong> Gains calculés</div><div class="stat-pill accent-purple"><strong>SANS COMPTE</strong> Local &amp; Cloud Sync</div><div class="stat-pill accent-teal"><strong>FR / EN</strong> Bilingue</div></div><div class="game-panel hero-window"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span> <span class="panel-tag">ROUTE 1 · COMBAT IDLE</span></div><span class="panel-tag">APERÇU EN JEU</span></div><a class="shot-link" href="../img/landing/shot-1.webp" target="_blank" rel="noopener"><img class="shot-img" src="../img/landing/shot-1.webp" srcset="../img/landing/shot-1-640.webp 640w, ../img/landing/shot-1.webp 1280w" sizes="(max-width: 720px) 100vw, 1020px" width="1280" height="720" loading="eager" decoding="async" alt="Écran de combat idle de PokéTime avec l'équipe Pokémon active face à des Pokémon sauvages"></a><div class="shot-caption"><span><strong>Équipe active, Combat en zone &amp; Boutique</strong> — toute ta partie dans une interface tactique lisible.</span></div></div></section><section class="game-panel" aria-labelledby="features"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span><h2 id="features">Qu'est-ce que PokéTime ?</h2></div><span class="panel-tag">SYSTÈMES</span></div><div class="panel-body"><p class="panel-intro">PokéTime est un jeu de fan Pokémon non officiel, de type idle / incrémental. Compose ton équipe, chasse les shinies, débloque de nouvelles zones et regarde tes chiffres exploser. Quelques minutes pour optimiser ta stratégie, puis laisse tourner le jeu.</p><div class="regions-bar" aria-label="Régions jouables"><div class="region-chip"><span>01</span> Kanto</div><div class="region-chip"><span>02</span> Johto</div><div class="region-chip"><span>03</span> Hoenn</div><div class="region-chip"><span>04</span> Sinnoh</div><div class="region-chip"><span>05</span> Unys</div><div class="region-chip"><span>06</span> Kalos</div><div class="region-chip"><span>07</span> Alola</div><div class="region-chip"><span>08</span> Galar</div><div class="region-chip"><span>09</span> Paldea</div></div><div class="feature-grid"><article class="feature-card accent-green"><div class="feature-icon"><img src="../img/Player-sprite.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--green">MONDE</span><h3>9 régions à explorer</h3></div><p>Voyage de Kanto à Paldea – Johto, Hoenn, Sinnoh, Unys, Kalos, Alola et Galar inclus – chacune avec ses zones, ses Pokémon et sa progression.</p></div></article><article class="feature-card accent-red"><div class="feature-icon"><img src="../img/quest-token.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge">COMBAT</span><h3>Combat &amp; capture en idle</h3></div><p>Combats en temps réel avec types, capacités et talents. Capture automatiquement, monte en niveau et fais évoluer tes Pokémon pendant que le jeu tourne tout seul.</p></div></article><article class="feature-card accent-blue"><div class="feature-icon"><img src="../img/pokedollars.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge">AFK</span><h3>Progression hors-ligne</h3></div><p>Ferme l'onglet et reviens plus tard : PokéTime calcule tes gains hors-ligne et t'affiche un rapport de ce que tu as obtenu.</p></div></article><article class="feature-card accent-gold"><div class="feature-icon"><img src="../img/marque-triomphe.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--gold">ENDGAME</span><h3>Tour des Champions &amp; Métro de Combat</h3></div><p>Mets ton équipe à l'épreuve avec des défis de fin de jeu : dresseurs plus coriaces, règles spéciales et récompenses.</p></div></article><article class="feature-card accent-purple"><div class="feature-icon"><img src="../img/logo-rocket.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--purple">MISSIONS</span><h3>Expéditions &amp; Team Rocket</h3></div><p>Envoie tes Pokémon en expédition, accomplis des quêtes et affronte la Team Rocket pour des récompenses rares.</p></div></article><article class="feature-card accent-amber"><div class="feature-icon"><img src="../img/legendary-egg.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--gold">DEX</span><h3>Collection &amp; maîtrise</h3></div><p>Fais éclore des œufs, complète ton Pokédex, débloque des synergies d'équipe et spécialise-toi avec un système de maîtrise à long terme.</p></div></article><article class="feature-card accent-teal"><div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.91A6 6 0 0 0 6.7 8.4 4.5 4.5 0 0 0 6.5 19Zm5.5-9 3 3h-2v3h-2v-3H9l3-3Z"/></svg></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--green">SYNC</span><h3>Cloud Sync chiffré E2E</h3></div><p>Synchronise tes sauvegardes entre PC et smartphone sans compte grâce à un simple QR code. Chiffrement de bout en bout côté appareil.</p></div></article><article class="feature-card accent-pink"><div class="feature-icon"><img src="../img/moomoo-farm.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--purple">META</span><h3>Tier List &amp; Ferme Écrémeuh</h3></div><p>Compare tes compositions avec la Tier List communautaire, gère ta Ferme Écrémeuh, le Poké Loisir et l'Académie Paldea.</p></div></article></div></div></section><section class="game-panel" aria-labelledby="screens"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span><h2 id="screens">Captures d'écran</h2></div><span class="panel-tag">INTERFACE</span></div><div class="panel-body"><div class="shots-grid"><figure class="shot-card"><div class="shot-card-bar">FICHE POKÉMON · STATS &amp; ULTIME</div><a class="shot-link" href="../img/landing/shot-2.webp" target="_blank" rel="noopener"><img class="shot-img" src="../img/landing/shot-2.webp" srcset="../img/landing/shot-2-640.webp 640w, ../img/landing/shot-2.webp 1280w" sizes="(max-width: 820px) 100vw, 490px" width="1280" height="720" loading="lazy" decoding="async" alt="Fiche détaillée d'un Pokémon dans PokéTime avec statistiques, IV, talent et capacité ultime"></a><figcaption class="shot-caption"><span>Consulte les IV, Méga-Évolutions, Talents, Attaques et Ultimes.</span></figcaption></figure><figure class="shot-card"><div class="shot-card-bar">CARTE DES RÉGIONS · ZONES</div><a class="shot-link" href="../img/landing/shot-3.webp" target="_blank" rel="noopener"><img class="shot-img" src="../img/landing/shot-3.webp" srcset="../img/landing/shot-3-640.webp 640w, ../img/landing/shot-3.webp 1280w" sizes="(max-width: 820px) 100vw, 490px" width="1280" height="720" loading="lazy" decoding="async" alt="Carte de sélection des régions et des zones de PokéTime"></a><figcaption class="shot-caption"><span>Explore les cartes interactives de Kanto jusqu'à Paldea.</span></figcaption></figure></div></div></section><section class="game-panel" aria-labelledby="faq"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span><h2 id="faq">FAQ</h2></div><span class="panel-tag">INFOS</span></div><div class="panel-body"><div class="faq-list"><details open><summary>PokéTime est-il gratuit ?</summary><p>Oui. PokéTime est entièrement gratuit, sans publicité et sans compte à créer.</p></details><details><summary>Faut-il télécharger quelque chose ?</summary><p>Non. Le jeu fonctionne dans ton navigateur sur ordinateur et mobile. Une <a href="https://github.com/PokeTime-Idle/PokeTime/releases/latest" target="_blank" rel="noopener noreferrer">application Desktop (Windows &amp; Linux)</a> optionnelle est aussi disponible.</p></details><details><summary>Le jeu progresse-t-il quand je suis absent ?</summary><p>Oui. C'est un jeu idle : ta progression est calculée hors-ligne et un rapport s'affiche à ton retour.</p></details><details><summary>Où est stockée ma sauvegarde ?</summary><p>Par défaut en local dans ton navigateur, avec export et import JSON libre. Tu peux activer en option le Cloud Sync chiffré de bout en bout (sans compte, via QR code) pour synchroniser PC et mobile. Une télémétrie technique strictement anonyme (équipes méta et erreurs JS, sans aucune donnée personnelle ni identifiant) aide à équilibrer le jeu.</p></details><details><summary>PokéTime est-il disponible dans d'autres langues ?</summary><p>Le jeu est disponible en français et en anglais.</p></details><details><summary>PokéTime est-il un jeu Pokémon officiel ?</summary><p>Non. C'est un projet de fan non officiel, sans lien avec Nintendo, Game Freak ou The Pokémon Company.</p></details></div></div></section><section class="game-panel" aria-labelledby="resources"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span><h2 id="resources">Explorer le Guide, la Tier List &amp; les Mises à jour</h2></div><span class="panel-tag">RESSOURCES</span></div><div class="panel-body"><div class="resources-grid"><a class="resource-card accent-green" href="guide/"><div class="feature-icon"><img src="../img/prof_chen.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--green">WIKI</span></div><h3>Les conseils du Prof Chen</h3><p>37 rubriques sur les régions, la Résonance régionale, les IV, les shinies, la Tour des Champions et les raccourcis.</p></div></a><a class="resource-card accent-gold" href="tier-list/"><div class="feature-icon"><img src="../img/marque-triomphe.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge feature-badge--gold">CLASSEMENT</span></div><h3>Tier List communautaire</h3><p>Classements PVE &amp; PVP en direct (Early, Mid, Late) de 606 Pokémon et taux d’utilisation méta.</p></div></a><a class="resource-card accent-blue" href="changelog/"><div class="feature-icon"><img src="../img/quest-token.png" width="24" height="24" loading="lazy" alt=""></div><div class="feature-meta"><div class="feature-head"><span class="feature-badge">MÀJ</span></div><h3>Changelog &amp; Patch Notes</h3><p>Dernières nouveautés, équilibrages de combat, nouvelles régions et améliorations techniques.</p></div></a></div></div></section><section class="game-panel" aria-labelledby="community"><div class="panel-header"><div class="panel-title-group"><span class="panel-dot" aria-hidden="true"></span><h2 id="community">Rejoins la communauté</h2></div><span class="panel-tag">LIENS</span></div><div class="panel-body"><div class="community-links"><a class="community-btn" href="https://discord.gg/PDCShbMx4S" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.27 5.33A17.4 17.4 0 0 0 15.88 4l-.2.37a16.1 16.1 0 0 1 4.06 1.3 16.5 16.5 0 0 0-13.48 0A16.1 16.1 0 0 1 10.32 4L10.12 4a17.4 17.4 0 0 0-3.39 1.33C3.72 8.9 2.88 12.37 3.3 15.8A17.6 17.6 0 0 0 8.7 18l.52-.7a11.5 11.5 0 0 1-1.82-.88l.45-.35c3.6 1.67 7.5 1.67 11.05 0l.46.35c-.58.35-1.19.65-1.83.88l.52.7a17.6 17.6 0 0 0 5.4-2.2c.5-4.06-.84-7.5-3.18-10.47ZM9.7 14.1c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.21 1.97-2.21 1.1 0 1.98.99 1.97 2.2 0 1.22-.87 2.21-1.97 2.21Zm6.6 0c-1.08 0-1.97-.99-1.97-2.2 0-1.22.87-2.21 1.97-2.21 1.1 0 1.98.99 1.97 2.2 0 1.22-.86 2.21-1.97 2.21Z"/></svg> <span>Discord (changelogs &amp; support)</span> </a><a class="community-btn" href="https://www.reddit.com/r/PokeTimeIdle/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 3.4a1.15 1.15 0 0 0-.78 1.95 6.9 6.9 0 0 0-3.55 1.22 2.05 2.05 0 1 0-2.22 3.32 3.8 3.8 0 0 0-.08.84c0 2.86 2.55 5.17 5.7 5.17s5.7-2.31 5.7-5.17c0-.29-.03-.57-.08-.84a2.05 2.05 0 1 0-2.14-3.24 6.9 6.9 0 0 0-3.1-1.1 1.15 1.15 0 0 0 .55-1.15Zm-4.55 8.2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Zm4.55 3.15c-.7.62-1.7.62-2.4 0a.55.55 0 0 1 .72-.84c.28.24.68.24.96 0a.55.55 0 0 1 .72.84Zm-.85-2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg> <span>Reddit r/PokeTimeIdle</span> </a><a class="community-btn" href="https://github.com/PokeTime-Idle/PokeTime/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.5 19.5h7M12 16.5v3M12 7.5v5.5M9.5 10.8 12 13.3l2.5-2.5"/></svg> <span>Application Desktop (Windows &amp; Linux)</span> </a><a class="community-btn" href="../en/" hreflang="en" lang="en"><img class="flag" src="../img/flags/gb.svg" width="20" height="13" alt=""> <span>English version</span></a></div><div class="final-cta-row"><p class="final-cta-note">Prêt à choisir ton starter ? Lance ta sauvegarde directement dans ton navigateur.</p><a class="cta-primary" href="../">▶ JOUER À POKÉTIME</a></div></div></section></main><footer><p>PokéTime est un projet de fan non officiel, sans lien avec Nintendo, Game Freak, Creatures Inc. ni The Pokémon Company, et non approuvé ni sponsorisé par eux. Pokémon et les noms des personnages Pokémon sont des marques de leurs propriétaires respectifs.</p></footer></div><script>(function () {
+            var host = location.hostname;
+            if (host === 'localhost' || host === '127.0.0.1' || host === '::1') return;
+            var beacon = document.createElement('script');
+            beacon.defer = true;
+            beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+            beacon.setAttribute('data-cf-beacon', '{"token": "d220d1fc691a4f9e985e1b2fc1e0d15b"}');
+            document.body.appendChild(beacon);
+        })();</script></body></html>
