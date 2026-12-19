@@ -1,0 +1,1 @@
+function a(t,r){const e=r||"";e&&t.dataset.intendedSrc!==e&&(t.dataset.intendedSrc=e,delete t.dataset.spriteFallbackApplied,delete t.dataset.spriteStaticTried,delete t.dataset.spriteOriginalSrc,t.classList.remove("sprite-fallback"),t.getAttribute("src")!==e&&t.setAttribute("src",e))}function i(t,r){return a(t,r),{update(e){a(t,e)}}}export{i as n,a as t};

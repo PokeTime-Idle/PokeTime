@@ -1,0 +1,1 @@
+import{Kt as t}from"./modals-BTf4V8Vu.js";import{n as c}from"./vendor-svelte-Bj_A3E1o.js";function f(o,s){const a=(Array.isArray(o)?o:[o]).map(r=>t.subscribe(r,s));c(()=>{for(const r of a)r()})}export{f as t};

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" role="img" aria-labelledby="paldea-title paldea-desc">
+  <title id="paldea-title">Paldea Region Map</title>
+  <desc id="paldea-desc">Stylized Paldea peninsula map with central Great Crater, northern Glaseado ridges, and coastal provinces.</desc>
+  <defs>
+    <linearGradient id="paldea-ocean" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#3a7ab8"/>
+      <stop offset="55%" stop-color="#275c93"/>
+      <stop offset="100%" stop-color="#1b3f6b"/>
+    </linearGradient>
+    <linearGradient id="paldea-land" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#cbd87d"/>
+      <stop offset="45%" stop-color="#96b95c"/>
+      <stop offset="100%" stop-color="#d4a359"/>
+    </linearGradient>
+    <linearGradient id="paldea-glaseado" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <radialGradient id="paldea-crater" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </radialGradient>
+    <filter id="paldea-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f2544" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="1000" fill="url(#paldea-ocean)"/>
+
+  <g opacity="0.16" stroke="#bae6fd" stroke-width="2" fill="none">
+    <path d="M40 160 Q 160 140 280 165"/>
+    <path d="M900 220 Q 1030 200 1150 225"/>
+    <path d="M80 840 Q 210 815 340 845"/>
+    <path d="M860 910 Q 980 885 1120 915"/>
+  </g>
+
+  <g filter="url(#paldea-shadow)">
+    <!-- Main Iberian-inspired Paldea landmass -->
+    <path d="M180 230
+             L310 155 L490 125 L680 120 L860 145 L1005 190 L1075 265
+             L1060 390 L1085 520 L1035 660 L995 795 L895 885 L750 910
+             L605 885 L475 895 L340 855 L220 770 L165 650 L150 510
+             L130 370 Z"
+          fill="url(#paldea-land)" stroke="#4d682a" stroke-width="8" stroke-linejoin="round"/>
+
+    <!-- Asado Desert (west) -->
+    <path d="M220 430 Q300 375 390 420 Q415 510 355 595 Q255 605 215 525 Z"
+          fill="#e2b96f" stroke="#b6893c" stroke-width="4" opacity="0.88"/>
+
+    <!-- Glaseado Mountain (north snowy ridge) -->
+    <path d="M510 185 L650 150 L825 180 L875 280 L765 320 L615 305 L495 270 Z"
+          fill="url(#paldea-glaseado)" stroke="#64748b" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Casseroya Lake (northwest basin) -->
+    <path d="M295 275 Q375 245 450 285 Q460 350 385 375 Q305 360 295 275 Z"
+          fill="#4ea4dc" stroke="#2c6fa1" stroke-width="4"/>
+
+    <!-- Great Crater of Paldea (center) -->
+    <circle cx="620" cy="495" r="118" fill="url(#paldea-crater)" stroke="#334155" stroke-width="10"/>
+    <circle cx="620" cy="495" r="78" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="10 8" opacity="0.7"/>
+
+    <!-- Mesagoza Plaza (south-center city ring) -->
+    <circle cx="660" cy="700" r="36" fill="#e2e8f0" stroke="#475569" stroke-width="5"/>
+    <circle cx="660" cy="700" r="16" fill="#f59e0b" opacity="0.9"/>
+
+    <!-- Southeastern Cabo Poco cove -->
+    <path d="M880 790 Q940 760 985 810 Q955 865 895 870 Z"
+          fill="#86efac" stroke="#3d6a28" stroke-width="4" opacity="0.8"/>
+  </g>
+
+  <text x="600" y="72" text-anchor="middle" font-family="system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="8" fill="#f8fafc">PALDEA</text>
+</svg>

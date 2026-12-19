@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /autogen/
+Disallow: /asset-manifest.json
+Disallow: /VERSION.json
+
+Sitemap: https://poketime-idle.com/sitemap.xml
